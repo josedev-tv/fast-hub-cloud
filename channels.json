@@ -2,19 +2,19 @@
   "Live World News": [
     {
       "name": "DW English (Live)",
-      "url": "https://akamaized.net",
+      "url": "https:dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
       "plot": "24/7 International News from Deutsche Welle (Germany)."
     },
     {
       "name": "France 24 English (Live)",
-      "url": "https://france24.com",
+      "url": "https://static.france24.com/live/F24_EN_HI_HLS/live_web.m3u8",
       "plot": "24/7 International News from Paris."
     }
   ],
   "Test 4K / HD Stream": [
     {
       "name": "Big Buck Bunny (Demo)",
-      "url": "https://mux.dev",
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
       "plot": "Open-source animated short film for testing smooth playback."
     }
   ]
