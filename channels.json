@@ -1,0 +1,21 @@
+{
+  "Live World News": [
+    {
+      "name": "DW English (Live)",
+      "url": "https://akamaized.net",
+      "plot": "24/7 International News from Deutsche Welle (Germany)."
+    },
+    {
+      "name": "France 24 English (Live)",
+      "url": "https://france24.com",
+      "plot": "24/7 International News from Paris."
+    }
+  ],
+  "Test 4K / HD Stream": [
+    {
+      "name": "Big Buck Bunny (Demo)",
+      "url": "https://mux.dev",
+      "plot": "Open-source animated short film for testing smooth playback."
+    }
+  ]
+}
